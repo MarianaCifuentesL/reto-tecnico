@@ -1,0 +1,334 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+    <title>Screenshots</title>
+
+<link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+<link rel="apple-touch-icon" sizes="57x57" href="apple-icon-57x57.png">
+<link rel="apple-touch-icon" sizes="60x60" href="apple-icon-60x60.png">
+<link rel="apple-touch-icon" sizes="72x72" href="apple-icon-72x72.png">
+<link rel="apple-touch-icon" sizes="76x76" href="apple-icon-76x76.png">
+<link rel="apple-touch-icon" sizes="114x114" href="apple-icon-114x114.png">
+<link rel="apple-touch-icon" sizes="120x120" href="apple-icon-120x120.png">
+<link rel="apple-touch-icon" sizes="144x144" href="apple-icon-144x144.png">
+<link rel="apple-touch-icon" sizes="152x152" href="apple-icon-152x152.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-icon-180x180.png">
+<link rel="icon" type="image/png" sizes="192x192"  href="android-icon-192x192.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<meta name="msapplication-TileColor" content="#ffffff">
+<meta name="msapplication-TileImage" content="/ms-icon-144x144.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="bootstrap-icons/bootstrap-icons.css">
+<!-- JQuery -->
+<script type="text/javascript" src="scripts/jquery-1.11.1.min.js"></script><!-- Required Stylesheets -->
+<link href="bootstrap-treeview/dist/bootstrap-treeview.min.css" rel="stylesheet">
+
+<!-- Required Javascript -->
+<script src="bootstrap-treeview/dist/bootstrap-treeview.min.js"></script><!-- DataTables -->
+<link type="text/css" href="datatables/1.13.1/datatables.min.css" rel="stylesheet" />
+<script type="text/javascript" src="datatables/1.13.1/datatables.min.js"></script>
+<script type="text/javascript" src="datatables/1.13.1/time-elapsed-dhms.js"></script>
+
+<link href="bootstrap/css/bootstrap.min.css" rel="stylesheet">
+<script src="bootstrap/js/bootstrap.min.js"></script>
+
+
+<script>
+    jQuery.fn.dataTable.ext.type.order['time-elapsed-dhms-pre'] = function(data) {
+
+        var matches = data.match(/^(\d+(?:\.\d+)?)\s*([a-z]+)/i);
+        var multipliers = {
+            ms: 1,
+            s: 1000,
+            m: 60000,
+            h: 3600000,
+            d: 86400000
+        };
+
+        if (matches) {
+            var multiplier = multipliers[matches[2].toLowerCase()];
+            return parseFloat(matches[1]) * multiplier;
+        } else {
+            return -1;
+        };
+    };
+</script>
+<link rel="stylesheet" href="css/core.css"/>
+<link rel="stylesheet" href="css/link.css"/>
+<link type="text/css" media="screen" href="css/screen.css" rel="Stylesheet"/>
+<!--CHART.JS-->
+<script src="chartjs/chart.js"></script>
+<script src="chartjs/chartjs-plugin-datalabels@2.0.0"></script>
+<script src="chartjs/patternomaly.min.js"></script>
+<script>
+    // Register the plugin to all charts:
+    Chart.register(ChartDataLabels);
+</script>
+<!-- Nivo Slider -->
+<link rel="stylesheet" href="nivo-slider/3.2/nivo-slider.css" type="text/css" media="screen" />
+<link rel="stylesheet" href="nivo-slider/3.2/themes/default/default.css" type="text/css" media="screen" />
+<script src="nivo-slider/3.2/jquery.nivo.slider.pack.js" type="text/javascript"></script>
+
+    <script type="text/javascript">
+
+        function getUrlVars() {
+            var vars = {};
+            var parts = window.location.href.replace(/[?&]+([^=&]+)=([^&]*)/gi, function (m, key, value) {
+                vars[key] = value;
+            });
+            return vars;
+        }
+
+        var screenshotIndex = getUrlVars()["screenshot"];
+
+        $(window).load(function () {
+            $('#slider').nivoSlider({
+                startSlide: screenshotIndex,
+                effect: 'fade',
+                animSpeed: 200,
+                manualAdvance: true
+            });
+        });
+
+        $(window).keydown(function(e) {
+            switch(e.which) {
+                case 37:
+                    $('a.nivo-prevNav').click();
+                    break;
+                case 39:
+                    $('a.nivo-nextNav').click();
+                    break;
+            }
+        });
+    </script>
+
+</head>
+
+<body>
+<div id="topheader">
+    <div id="topbanner">
+        <div id="logo"><a href="index.html"><img src="images/serenity-logo.png" border="0"/></a></div>
+        <div id="projectname-banner" style="float:right">
+            <span class="projectname">
+                <span class="projecttitle">Serenity BDD Report</span>
+                <span class="projectsubtitle"></span>
+            </span>
+        </div>
+    </div>
+</div>
+
+<div class="middlecontent">
+    <div id="contenttop">
+        <div class="middlebg">
+            <span class="breadcrumbs">
+                <a href="index.html">Home</a>
+                > <span class="truncate-40"><a
+                    href="537d072c9a541bc6b70c64a0340162a48607bbe60853dde18a92a0ae95ede434.html">Filtrado De Promociones Por Categor&iacute;a</a></span>
+                > <span class="truncate-60"><a
+                    href="63e00f887b5b63cb485d46650e78c9766801108293de0ce8830d5307031a93fb.html">Regresar a todas las promociones </a></span>
+                > Screenshots
+            </span>
+        </div>
+        <div class="rightbg"></div>
+    </div>
+
+    <div class="clr"></div>
+
+    <!--/* starts second table*/-->
+<div>
+    <ul class="nav nav-tabs" role="tablist">
+        <li class="active">
+            <a href="#"><i class="bi bi-journal-check"></i> Overall Test Results</a>
+        </li>
+        <li >
+            <a href="capabilities.html"><i class="bi bi-journal-text"></i> Requirements</a>
+        </li>
+        <li >
+            <a href="576946480b52ad056d6f5bddf874399c83582ecf90963cc074a14c70580e7d9f.html"><i class="bi bi-chat-text"></i> Features</a>
+        </li>
+    </ul>
+    <span class="date-and-time"><a href="build-info.html"><i class="bi bi-info-circle"></i></a> Report generated 08-06-2026 21:48</span>
+    <br style="clear:left"/>
+</div>
+
+    <div class="clr"></div>
+
+
+    <div id="contentbody">
+        <div class="titlebar">
+            <div class="story-title">
+                <table class="outcome-header">
+                    <tr>
+                        <td>
+                            <div>
+                                <h3 class="discreet-story-header">
+                                    <i class="fs-2 bi bi-chat-left-quote large-icon"></i>
+                                    <span class="story-header-title">Filtrado De Promociones Por Categoría </span>
+                                    <span class="badge tag-badge" style="">Feature</span>
+                                </h3>
+
+                                <div class="discreet-requirement-narrative-title">
+                                Como usuario de MOVii<br />
+Quiero filtrar promociones por categoría<br />
+Para encontrar beneficios de manera más rápida
+                                </div>
+                            </div>
+
+                        </td>
+                        <td valign="top" align="right">
+                            <p class="tag">
+                                <span class="badge tag-badge" style="background:default;"
+                                    <i class="bi bi-tag-fill"></i>&nbsp;<a class="tagLink" style="background:default;" href="6fe0671aeea9e76b6998ee682216d11c7748a4152740df0586f3c256ecb3f5da.html">Chrome
+                                </a>
+                                </span>
+                            </p>
+                            <p class="tag">
+                                <span class="badge tag-badge" style="background:default;"
+                                    <i class="bi bi-tag-fill"></i>&nbsp;<a class="tagLink" style="background:default;" href="f55cf301e8f51d63aebeb8bc8dbe880df940586e2a502c7a3e24c2b639523f8f.html">Windows
+                                </a>
+                                </span>
+                            </p>
+                            <p class="tag">
+                                <span class="badge tag-badge" style="background:default;"
+                                    <i class="bi bi-tag-fill"></i>&nbsp;<a class="tagLink" style="background:default;" href="773a571d092c5846a3019576b732f5fa2a9b129891c011c10cda8839a7f193e0.html">Regresion
+                                </a>
+                                </span>
+                            </p>
+                            <p class="tag">
+                                <span class="badge tag-badge" style="background:default;"
+                                    <i class="bi bi-tag-fill"></i>&nbsp;<a class="tagLink" style="background:default;" href="5698da923f295f46ce5ab64ced2311fc60caa4e36b32112606d3adcfdce3f60b.html">30 To 60 Seconds
+                                        (Duration)
+                                </a>
+                                </span>
+                            </p>
+                            <p class="tag">
+                                <span class="badge tag-badge" style="background:default;"
+                                    <i class="bi bi-tag-fill"></i>&nbsp;<a class="tagLink" style="background:default;" href="59736924e81ea98f655ac8eba7cd96079d8d80131e0c4360daf32a724d0b38a0.html">Chrome, Windows
+                                </a>
+                                </span>
+                            </p>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+            <div class="story-title">
+                <table class="outcome-header">
+                    <tr>
+                        <td colspan="2" class="test-title-bar">
+                            <span class="outcome-icon"><a href='##beforetable'><i class='bi bi-check-circle-fill success-icon fa-2x' title='SUCCESS'></i></a></span>
+                            <span class="test-case-title">
+                                <span class="success-color">Regresar a todas las promociones
+                                    <span class="related-issue-title"></span>
+                                </span>
+                            </span>
+
+                        </td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <div class="clr"></div>
+
+    <div class="story-title">
+        <h3>Scenario:</h3>
+        <div class="scenario">When selecciona la categoría "&lt;categoria&gt;"<br>And selecciona la categoría "Todas las entradas"<br>Then deben visualizarse nuevamente todas las promociones</div>
+    </div>
+
+    <div id="beforetable"></div>
+    <div id="contenttilttle">
+        <div class="slider-wrapper theme-default">
+            <div id="slider">
+                <img src="9c837aa109c6f86264330445bf132c84f85857ebc7410cb2c9aad1246e3ecf9d.png" title=" 1: Regresar a todas las promociones ({categoria=Restaurantes})" width="0"/>
+                <img src="9c837aa109c6f86264330445bf132c84f85857ebc7410cb2c9aad1246e3ecf9d.png" title=" Given que el usuario se encuentra en la p&aacute;gina de promociones" width="0"/>
+                <img src="9c837aa109c6f86264330445bf132c84f85857ebc7410cb2c9aad1246e3ecf9d.png" title=" User abrir navegador task" width="0"/>
+                <img src="9c837aa109c6f86264330445bf132c84f85857ebc7410cb2c9aad1246e3ecf9d.png" title=" user opens the browser at https://www.movii.com.co/" width="0"/>
+                <img src="72a8ed69e0d591499e98fbf19c738dd2e34b42d8ab94372c270dc9799bbd074a.png" title=" user opens the browser at https://www.movii.com.co/ (completed)" width="0"/>
+                <img src="72a8ed69e0d591499e98fbf19c738dd2e34b42d8ab94372c270dc9799bbd074a.png" title=" User abrir navegador task (completed)" width="0"/>
+                <img src="72a8ed69e0d591499e98fbf19c738dd2e34b42d8ab94372c270dc9799bbd074a.png" title=" User seleccionar persona task" width="0"/>
+                <img src="72a8ed69e0d591499e98fbf19c738dd2e34b42d8ab94372c270dc9799bbd074a.png" title=" User click on" width="0"/>
+                <img src="e80d2a472dc501daea9a6fc733729ec1d06a332d8b6a5fe98a34db8d516d3bff.png" title=" User click on (completed)" width="0"/>
+                <img src="e80d2a472dc501daea9a6fc733729ec1d06a332d8b6a5fe98a34db8d516d3bff.png" title=" User seleccionar persona task (completed)" width="0"/>
+                <img src="e80d2a472dc501daea9a6fc733729ec1d06a332d8b6a5fe98a34db8d516d3bff.png" title=" User cerrar modal task" width="0"/>
+                <img src="97e6c0a4966921d75d7f5fba5b34e1f53d83bfdfc43be1712b520f920e9aa7cc.png" title=" user clicks on overlay del popup" width="0"/>
+                <img src="9ef1aaf6905d6e7ed1b2ca4ad79f33d3326db8770c2a9cf910d00ab8f3c86846.png" title=" user clicks on overlay del popup (completed)" width="0"/>
+                <img src="e0438ec1da16335617b2ac07f63c3e9707a465e433749738017cfc69de26f0d8.png" title=" user clicks on Bot&oacute;n cerrar modal" width="0"/>
+                <img src="9ef1aaf6905d6e7ed1b2ca4ad79f33d3326db8770c2a9cf910d00ab8f3c86846.png" title=" user clicks on Bot&oacute;n cerrar modal (completed)" width="0"/>
+                <img src="9ef1aaf6905d6e7ed1b2ca4ad79f33d3326db8770c2a9cf910d00ab8f3c86846.png" title=" User cerrar modal task (completed)" width="0"/>
+                <img src="9ef1aaf6905d6e7ed1b2ca4ad79f33d3326db8770c2a9cf910d00ab8f3c86846.png" title=" User seleccionar promociones task" width="0"/>
+                <img src="9ef1aaf6905d6e7ed1b2ca4ad79f33d3326db8770c2a9cf910d00ab8f3c86846.png" title=" User click on" width="0"/>
+                <img src="e949a813b91467713987fc1ce9fd1fb05412ea0b32164ed98333a5395d8685fe.png" title=" User click on (completed)" width="0"/>
+                <img src="e949a813b91467713987fc1ce9fd1fb05412ea0b32164ed98333a5395d8685fe.png" title=" User seleccionar promociones task (completed)" width="0"/>
+                <img src="e949a813b91467713987fc1ce9fd1fb05412ea0b32164ed98333a5395d8685fe.png" title=" Then overlay del popup should be an element that is visible" width="0"/>
+                <img src="e949a813b91467713987fc1ce9fd1fb05412ea0b32164ed98333a5395d8685fe.png" title=" Given que el usuario se encuentra en la p&aacute;gina de promociones (completed)" width="0"/>
+                <img src="e949a813b91467713987fc1ce9fd1fb05412ea0b32164ed98333a5395d8685fe.png" title=" When selecciona la categor&iacute;a &quot;Restaurantes&quot;" width="0"/>
+                <img src="e949a813b91467713987fc1ce9fd1fb05412ea0b32164ed98333a5395d8685fe.png" title=" User seleccionar categoria task" width="0"/>
+                <img src="3b76d5bc0868bf5a91f8564dd1858d5f2c8944826c46aa0c3e3da418b3586863.png" title=" user clicks on categor&iacute;a Restaurantes" width="0"/>
+                <img src="bbf79ff6c4a040f67898b5749abd31dcd32c042d0d21df3e6918a1667db1732c.png" title=" user clicks on categor&iacute;a Restaurantes (completed)" width="0"/>
+                <img src="f2abddbdc5d7b051494b93c7ddeff43999941220f2623496d9d341eaf980ae40.png" title=" User seleccionar categoria task (completed)" width="0"/>
+                <img src="f2abddbdc5d7b051494b93c7ddeff43999941220f2623496d9d341eaf980ae40.png" title=" When selecciona la categor&iacute;a &quot;Restaurantes&quot; (completed)" width="0"/>
+                <img src="f2abddbdc5d7b051494b93c7ddeff43999941220f2623496d9d341eaf980ae40.png" title=" And selecciona la categor&iacute;a &quot;Todas las entradas&quot;" width="0"/>
+                <img src="f2abddbdc5d7b051494b93c7ddeff43999941220f2623496d9d341eaf980ae40.png" title=" User seleccionar categoria task" width="0"/>
+                <img src="7229f182e291a398c7bc8c9485516cc8a2f5e03eefb82c9a1b5b17e09a867999.png" title=" user clicks on categor&iacute;a Todas las entradas" width="0"/>
+                <img src="8d1d57ee846870df1b6a4e6456efb89bde1a1e39e310b3342e9e597cb878c89a.png" title=" user clicks on categor&iacute;a Todas las entradas (completed)" width="0"/>
+                <img src="7ff3af40a5219f1e3f72b13a230717e9d6fdae776c907cfca544e23afa5484fa.png" title=" User seleccionar categoria task (completed)" width="0"/>
+                <img src="7ff3af40a5219f1e3f72b13a230717e9d6fdae776c907cfca544e23afa5484fa.png" title=" And selecciona la categor&iacute;a &quot;Todas las entradas&quot; (completed)" width="0"/>
+                <img src="6fc3872a1ea259d51f47abe35086a7e386f59bd1ddcc1f785e3248db257511fc.png" title=" Then deben visualizarse nuevamente todas las promociones" width="0"/>
+                <img src="6fc3872a1ea259d51f47abe35086a7e386f59bd1ddcc1f785e3248db257511fc.png" title=" Then lista completa promociones question" width="0"/>
+                <img src="6fc3872a1ea259d51f47abe35086a7e386f59bd1ddcc1f785e3248db257511fc.png" title=" 1: Regresar a todas las promociones ({categoria=Restaurantes}) (completed)" width="0"/>
+                <img src="9c837aa109c6f86264330445bf132c84f85857ebc7410cb2c9aad1246e3ecf9d.png" title=" 2: Regresar a todas las promociones ({categoria=Entretenimiento})" width="0"/>
+                <img src="9c837aa109c6f86264330445bf132c84f85857ebc7410cb2c9aad1246e3ecf9d.png" title=" Given que el usuario se encuentra en la p&aacute;gina de promociones" width="0"/>
+                <img src="9c837aa109c6f86264330445bf132c84f85857ebc7410cb2c9aad1246e3ecf9d.png" title=" User abrir navegador task" width="0"/>
+                <img src="9c837aa109c6f86264330445bf132c84f85857ebc7410cb2c9aad1246e3ecf9d.png" title=" user opens the browser at https://www.movii.com.co/" width="0"/>
+                <img src="72a8ed69e0d591499e98fbf19c738dd2e34b42d8ab94372c270dc9799bbd074a.png" title=" user opens the browser at https://www.movii.com.co/ (completed)" width="0"/>
+                <img src="72a8ed69e0d591499e98fbf19c738dd2e34b42d8ab94372c270dc9799bbd074a.png" title=" User abrir navegador task (completed)" width="0"/>
+                <img src="72a8ed69e0d591499e98fbf19c738dd2e34b42d8ab94372c270dc9799bbd074a.png" title=" User seleccionar persona task" width="0"/>
+                <img src="72a8ed69e0d591499e98fbf19c738dd2e34b42d8ab94372c270dc9799bbd074a.png" title=" User click on" width="0"/>
+                <img src="bbc4d7f745af8ef47992bdbca745537d42c3982d1da83642d751ec50dfd95eb5.png" title=" User click on (completed)" width="0"/>
+                <img src="bbc4d7f745af8ef47992bdbca745537d42c3982d1da83642d751ec50dfd95eb5.png" title=" User seleccionar persona task (completed)" width="0"/>
+                <img src="bbc4d7f745af8ef47992bdbca745537d42c3982d1da83642d751ec50dfd95eb5.png" title=" User cerrar modal task" width="0"/>
+                <img src="bbc4d7f745af8ef47992bdbca745537d42c3982d1da83642d751ec50dfd95eb5.png" title=" user clicks on overlay del popup" width="0"/>
+                <img src="812549da3ba4ffc1025306cc5285ac2c5431df0fce5b17792c8018529e1afcb3.png" title=" user clicks on overlay del popup (completed)" width="0"/>
+                <img src="7e9ce93f85b0e881bff74110425d4ce50d6dd08a7ed2d677224cd50b97a36d2e.png" title=" user clicks on Bot&oacute;n cerrar modal" width="0"/>
+                <img src="812549da3ba4ffc1025306cc5285ac2c5431df0fce5b17792c8018529e1afcb3.png" title=" user clicks on Bot&oacute;n cerrar modal (completed)" width="0"/>
+                <img src="812549da3ba4ffc1025306cc5285ac2c5431df0fce5b17792c8018529e1afcb3.png" title=" User cerrar modal task (completed)" width="0"/>
+                <img src="812549da3ba4ffc1025306cc5285ac2c5431df0fce5b17792c8018529e1afcb3.png" title=" User seleccionar promociones task" width="0"/>
+                <img src="812549da3ba4ffc1025306cc5285ac2c5431df0fce5b17792c8018529e1afcb3.png" title=" User click on" width="0"/>
+                <img src="e949a813b91467713987fc1ce9fd1fb05412ea0b32164ed98333a5395d8685fe.png" title=" User click on (completed)" width="0"/>
+                <img src="e949a813b91467713987fc1ce9fd1fb05412ea0b32164ed98333a5395d8685fe.png" title=" User seleccionar promociones task (completed)" width="0"/>
+                <img src="e949a813b91467713987fc1ce9fd1fb05412ea0b32164ed98333a5395d8685fe.png" title=" Then overlay del popup should be an element that is visible" width="0"/>
+                <img src="e949a813b91467713987fc1ce9fd1fb05412ea0b32164ed98333a5395d8685fe.png" title=" Given que el usuario se encuentra en la p&aacute;gina de promociones (completed)" width="0"/>
+                <img src="e949a813b91467713987fc1ce9fd1fb05412ea0b32164ed98333a5395d8685fe.png" title=" When selecciona la categor&iacute;a &quot;Entretenimiento&quot;" width="0"/>
+                <img src="e949a813b91467713987fc1ce9fd1fb05412ea0b32164ed98333a5395d8685fe.png" title=" User seleccionar categoria task" width="0"/>
+                <img src="3b76d5bc0868bf5a91f8564dd1858d5f2c8944826c46aa0c3e3da418b3586863.png" title=" user clicks on categor&iacute;a Entretenimiento" width="0"/>
+                <img src="4d6dba088172d306a1b4f3d5da2cf5c8653c01ec5a8cd0c88a47d9e4925507fa.png" title=" user clicks on categor&iacute;a Entretenimiento (completed)" width="0"/>
+                <img src="42d25d66ee02d7cb5cd216c5cb7c07aec813e95d7643722e02c6c49d98aaa323.png" title=" User seleccionar categoria task (completed)" width="0"/>
+                <img src="42d25d66ee02d7cb5cd216c5cb7c07aec813e95d7643722e02c6c49d98aaa323.png" title=" When selecciona la categor&iacute;a &quot;Entretenimiento&quot; (completed)" width="0"/>
+                <img src="42d25d66ee02d7cb5cd216c5cb7c07aec813e95d7643722e02c6c49d98aaa323.png" title=" And selecciona la categor&iacute;a &quot;Todas las entradas&quot;" width="0"/>
+                <img src="42d25d66ee02d7cb5cd216c5cb7c07aec813e95d7643722e02c6c49d98aaa323.png" title=" User seleccionar categoria task" width="0"/>
+                <img src="d1563121fd6dc4fe9ffd6086dfa042fd65fe36d32910091f41d1ee434cf2b340.png" title=" user clicks on categor&iacute;a Todas las entradas" width="0"/>
+                <img src="eda0af138914c764144e0f0d348868377b4cf778e1b83a641db6e9827fb0449c.png" title=" user clicks on categor&iacute;a Todas las entradas (completed)" width="0"/>
+                <img src="6fc3872a1ea259d51f47abe35086a7e386f59bd1ddcc1f785e3248db257511fc.png" title=" User seleccionar categoria task (completed)" width="0"/>
+                <img src="6fc3872a1ea259d51f47abe35086a7e386f59bd1ddcc1f785e3248db257511fc.png" title=" And selecciona la categor&iacute;a &quot;Todas las entradas&quot; (completed)" width="0"/>
+                <img src="6fc3872a1ea259d51f47abe35086a7e386f59bd1ddcc1f785e3248db257511fc.png" title=" Then deben visualizarse nuevamente todas las promociones" width="0"/>
+                <img src="6fc3872a1ea259d51f47abe35086a7e386f59bd1ddcc1f785e3248db257511fc.png" title=" Then lista completa promociones question" width="0"/>
+
+                <img src="6fc3872a1ea259d51f47abe35086a7e386f59bd1ddcc1f785e3248db257511fc.png" title=" 2: Regresar a todas las promociones ({categoria=Entretenimiento}) (completed): <span class='success-color'>SUCCESS</span>" width="0"/>
+            </div>
+        </div>
+
+
+    </div>
+</div>
+<div id="beforefooter"></div>
+<div id="bottomfooter">
+    <span class="version">Serenity BDD version 4.0.12</span>
+</div>
+</body>
+</html>
